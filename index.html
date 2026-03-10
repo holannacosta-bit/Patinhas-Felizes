@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Patinhas Felizes — ONG dedicada ao resgate, cuidado e adoção responsável de gatos em situação de vulnerabilidade." />
+  <meta name="theme-color" content="#c97b84" />
+
+  <!-- Open Graph -->
+  <meta property="og:title"       content="Patinhas Felizes — ONG de Resgate de Gatos" />
+  <meta property="og:description" content="Cada patinha merece amor. Conheça nossa missão de resgatar, cuidar e encontrar lares para gatinhos em situação de vulnerabilidade." />
+  <meta property="og:type"        content="website" />
+
+  <title>Patinhas Felizes — ONG de Resgate e Adoção de Gatos</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Jost:wght@400;500;600;700&family=Lato:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Folhas de Estilo — carregadas em ordem de dependência -->
+  <link rel="stylesheet" href="assets/css/variaveis.css" />
+  <link rel="stylesheet" href="assets/css/reset.css" />
+  <link rel="stylesheet" href="assets/css/componentes.css" />
+  <link rel="stylesheet" href="assets/css/secoes.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════
+       NAVEGAÇÃO PRINCIPAL
+  ══════════════════════════════════ -->
+  <header class="nav" role="banner">
+    <div class="container">
+      <nav class="nav__interior" aria-label="Navegação principal">
+
+        <!-- Logo -->
+        <a href="#" class="nav__logo" aria-label="Patinhas Felizes — Página inicial">
+          <span class="nav__logo-nome">Patinhas Felizes</span>
+          <span class="nav__logo-tagline">ONG de Resgate Felino</span>
+        </a>
+
+        <!-- Menu Desktop -->
+        <ul class="nav__menu" role="list">
+          <li><a href="#sobre"       class="nav__link">Sobre Nós</a></li>
+          <li><a href="#adocao"      class="nav__link">Adoção</a></li>
+          <li><a href="#como-atuamos" class="nav__link">Como Atuamos</a></li>
+          <li><a href="#depoimentos" class="nav__link">Depoimentos</a></li>
+          <li><a href="#como-ajudar" class="nav__link">Como Ajudar</a></li>
+        </ul>
+
+        <!-- Ações Desktop -->
+        <div class="nav__acoes">
+          <a href="#adocao"      class="btn btn--contorno btn--pequeno">Ver Gatinhos</a>
+          <a href="#como-ajudar" class="btn btn--primario btn--pequeno">Quero Ajudar</a>
+        </div>
+
+        <!-- Botão Hamburger (Mobile) -->
+        <button
+          class="nav__hamburger"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="menu-mobile"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </nav>
+    </div>
+
+    <!-- Menu Mobile -->
+    <nav id="menu-mobile" class="nav__mobile" aria-label="Menu mobile">
+      <a href="#sobre"        class="nav__link">Sobre Nós</a>
+      <a href="#adocao"       class="nav__link">Adoção</a>
+      <a href="#como-atuamos" class="nav__link">Como Atuamos</a>
+      <a href="#depoimentos"  class="nav__link">Depoimentos</a>
+      <a href="#como-ajudar"  class="nav__link">Como Ajudar</a>
+      <a href="#como-ajudar"  class="btn btn--primario">Quero Ajudar ♥</a>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- ══════════════════════════════════
+         HERO — APRESENTAÇÃO PRINCIPAL
+    ══════════════════════════════════ -->
+    <section class="hero secao container" aria-labelledby="titulo-hero">
+
+      <!-- Decoração de fundo -->
+      <div class="hero__circulo-decorativo hero__circulo-decorativo--1" aria-hidden="true"></div>
+      <div class="hero__circulo-decorativo hero__circulo-decorativo--2" aria-hidden="true"></div>
+
+      <!-- Coluna de Conteúdo -->
+      <div class="hero__conteudo">
+
+        <div class="revelar">
+          <span class="etiqueta-secao">ONG de Resgate Felino</span>
+        </div>
+
+        <h1 id="titulo-hero" class="hero__titulo revelar revelar-atraso-1">
+          Cada patinha<br />
+          merece um lar<br />
+          <em>cheio de amor</em>
+        </h1>
+
+        <p class="hero__subtitulo revelar revelar-atraso-2">
+          Resgatamos, cuidamos e encontramos famílias amorosas para gatos
+          em situação de vulnerabilidade. Junte-se à nossa causa.
+        </p>
+
+        <div class="hero__acoes revelar revelar-atraso-3">
+          <a href="#adocao"      class="btn btn--primario btn--grande">
+            🐱 Quero Adotar
+          </a>
+          <a href="#como-ajudar" class="btn btn--contorno btn--grande">
+            Quero Contribuir
+          </a>
+        </div>
+
+        <!-- Números Rápidos -->
+        <div class="hero__numeros-rapidos revelar revelar-atraso-4">
+          <div class="hero__numero">
+            <span
+              class="hero__numero-valor"
+              data-contador="840"
+              data-sufixo="+"
+              aria-label="Mais de 840 gatos resgatados"
+            >840+</span>
+            <span class="hero__numero-rotulo">Resgatados</span>
+          </div>
+          <div class="hero__numero">
+            <span
+              class="hero__numero-valor"
+              data-contador="612"
+              data-sufixo=""
+              aria-label="612 adoções realizadas"
+            >612</span>
+            <span class="hero__numero-rotulo">Adotados</span>
+          </div>
+          <div class="hero__numero">
+            <span
+              class="hero__numero-valor"
+              data-contador="7"
+              data-sufixo=" anos"
+              aria-label="7 anos de atuação"
+            >7 anos</span>
+            <span class="hero__numero-rotulo">De Missão</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Coluna Visual -->
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__quadro-principal">
+
+          <!-- Card principal com foto do gato em destaque -->
+          <div class="hero__foto-principal">
+            <div class="hero__emoji-principal">🐈</div>
+            <div class="hero__legenda-foto">
+              <p class="hero__legenda-nome">Mingau</p>
+              <p class="hero__legenda-detalhe">Disponível para adoção ✨</p>
+            </div>
+          </div>
+
+          <!-- Cartão flutuante superior -->
+          <div class="hero__cartao-flutuante hero__cartao-flutuante--1">
+            <div class="cf-icone">🏠</div>
+            <div class="cf-titulo">Adotados este mês</div>
+            <div class="cf-valor">23 gatinhos</div>
+          </div>
+
+          <!-- Cartão flutuante inferior -->
+          <div class="hero__cartao-flutuante hero__cartao-flutuante--2">
+            <div class="cf-icone">💊</div>
+            <div class="cf-titulo">Em tratamento</div>
+            <div class="cf-valor">18 em recuperação</div>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- ══════════════════════════════════
+         ESTATÍSTICAS DA ONG
+    ══════════════════════════════════ -->
+    <section class="estatisticas" aria-labelledby="titulo-estatisticas">
+      <div class="container">
+
+        <h2 id="titulo-estatisticas" class="sr-apenas">Números da nossa atuação</h2>
+
+        <div class="estatisticas__grade">
+
+          <article class="cartao-estatistica revelar">
+            <span class="cartao-estatistica__icone" aria-hidden="true">🐾</span>
+            <p
+              class="cartao-estatistica__valor"
+              data-contador="840"
+              data-sufixo="+"
+              aria-label="Mais de 840 gatos resgatados"
+            >840+</p>
+            <p class="cartao-estatistica__rotulo">Gatos Resgatados</p>
+          </article>
+
+          <article class="cartao-estatistica revelar revelar-atraso-1">
+            <span class="cartao-estatistica__icone" aria-hidden="true">🏠</span>
+            <p
+              class="cartao-estatistica__valor"
+              data-contador="612"
+              data-sufixo=""
+              aria-label="612 adoções realizadas"
+            >612</p>
+            <p class="cartao-estatistica__rotulo">Adoções Realizadas</p>
+          </article>
+
+          <article class="cartao-estatistica revelar revelar-atraso-2">
+            <span class="cartao-estatistica__icone" aria-hidden="true">💉</span>
+            <p
+              class="cartao-estatistica__valor"
+              data-contador="1200"
+              data-sufixo="+"
+              aria-label="Mais de 1200 atendimentos veterinários"
+            >1200+</p>
+            <p class="cartao-estatistica__rotulo">Atendimentos Vet.</p>
+          </article>
+
+          <article class="cartao-estatistica revelar revelar-atraso-3">
+            <span class="cartao-estatistica__icone" aria-hidden="true">❤️</span>
+            <p
+              class="cartao-estatistica__valor"
+              data-contador="340"
+              data-sufixo="+"
+              aria-label="Mais de 340 voluntários"
+            >340+</p>
+            <p class="cartao-estatistica__rotulo">Voluntários Ativos</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════
+         SOBRE A ONG
+    ══════════════════════════════════ -->
+    <section id="sobre" class="sobre secao" aria-labelledby="titulo-sobre">
+      <div class="container">
+        <div class="sobre__interior">
+
+          <!-- Mosaico de fotos -->
+          <div class="sobre__visual" aria-hidden="true">
+            <div class="sobre__foto sobre__foto--destaque">🐈‍⬛</div>
+            <div class="sobre__foto">🐱</div>
+            <div class="sobre__foto">😸</div>
+          </div>
+
+          <!-- Conteúdo de texto -->
+          <div class="sobre__conteudo">
+            <span class="etiqueta-secao revelar">Nossa História</span>
+
+            <h2 id="titulo-sobre" class="sobre__titulo revelar revelar-atraso-1">
+              Sete anos dedicados<br />
+              às <em class="destaque-italic">patinhas</em> que precisam
+            </h2>
+
+            <p class="sobre__texto revelar revelar-atraso-2">
+              Fundada em 2017 por um grupo de tutores apaixonados por felinos,
+              a <strong>Patinhas Felizes</strong> nasceu da necessidade urgente de dar
+              atenção a gatos em situação de rua e maus-tratos na cidade.
+            </p>
+
+            <p class="sobre__texto revelar revelar-atraso-3">
+              Hoje, contamos com uma rede de mais de 340 voluntários, parceiros
+              veterinários dedicados e um espaço físico de acolhimento onde cada
+              animal recebe todos os cuidados necessários antes de encontrar seu lar definitivo.
+            </p>
+
+            <!-- Pilares da missão -->
+            <ul class="sobre__missoes revelar revelar-atraso-4" aria-label="Pilares da nossa missão">
+
+              <li class="sobre__missao-item">
+                <div class="sobre__missao-icone" aria-hidden="true">🔍</div>
+                <p class="sobre__missao-texto">
+                  <strong>Resgate ativo</strong> — patrulhamento semanal em áreas de risco
+                  e atendimento a denúncias de maus-tratos.
+                </p>
+              </li>
+
+              <li class="sobre__missao-item">
+                <div class="sobre__missao-icone" aria-hidden="true">💊</div>
+                <p class="sobre__missao-texto">
+                  <strong>Cuidado completo</strong> — castração, vacinação, tratamento de
+                  doenças e reabilitação comportamental antes da adoção.
+                </p>
+              </li>
+
+              <li class="sobre__missao-item">
+                <div class="sobre__missao-icone" aria-hidden="true">🏠</div>
+                <p class="sobre__missao-texto">
+                  <strong>Adoção responsável</strong> — processo criterioso de avaliação
+                  para garantir que cada gato vá para um lar seguro e amoroso.
+                </p>
+              </li>
+
+            </ul>
+
+            <div class="revelar revelar-atraso-5">
+              <a href="#como-ajudar" class="btn btn--primario btn--grande">
+                Faça Parte da Nossa Missão
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════
+         GATINHOS DISPONÍVEIS PARA ADOÇÃO
+    ══════════════════════════════════ -->
+    <section id="adocao" class="adocao secao" aria-labelledby="titulo-adocao">
+      <div class="container">
+
+        <header class="adocao__cabecalho">
+          <span class="etiqueta-secao revelar">Adoção Responsável</span>
+          <h2 id="titulo-adocao" class="adocao__titulo revelar revelar-atraso-1">
+            Conheça quem está<br />esperando por você
+          </h2>
+          <p class="adocao__subtitulo revelar revelar-atraso-2">
+            Todos os nossos gatinhos passam por avaliação veterinária completa,
+            vacinação e castração antes de serem disponibilizados para adoção.
+          </p>
+        </header>
+
+        <div class="adocao__grade">
+
+          <!-- Gato 1 -->
+          <article class="cartao-gato revelar" tabindex="0" role="article" aria-label="Gato Mingau disponível para adoção">
+            <div class="cartao-gato__foto">
+              <div class="cartao-gato__emoji" aria-hidden="true">🐈</div>
+              <div class="cartao-gato__status">
+                <span class="distintivo distintivo--disponivel">● Disponível</span>
+              </div>
+            </div>
+            <div class="cartao-gato__corpo">
+              <h3 class="cartao-gato__nome">Mingau</h3>
+              <p class="cartao-gato__descricao">
+                Macho, 2 anos. Dócil e carinhoso, adora colo e brincadeiras.
+                Castrado, vacinado e vermifugado.
+              </p>
+              <ul class="cartao-gato__atributos" aria-label="Características">
+                <li class="cartao-gato__tag">Dócil</li>
+                <li class="cartao-gato__tag">Castrado</li>
+                <li class="cartao-gato__tag">Vacinado</li>
+                <li class="cartao-gato__tag">2 anos</li>
+              </ul>
+              <a href="#como-ajudar" class="btn btn--primario" style="width:100%;justify-content:center;">
+                Quero Adotar
+              </a>
+            </div>
+          </article>
+
+          <!-- Gato 2 -->
+          <article class="cartao-gato revelar revelar-atraso-1" tabindex="0" role="article" aria-label="Gata Biscuit disponível para adoção">
+            <div class="cartao-gato__foto" style="background: linear-gradient(160deg, #fff8f0, #feecd8);">
+              <div class="cartao-gato__emoji" aria-hidden="true">😺</div>
+              <div class="cartao-gato__status">
+                <span class="distintivo distintivo--disponivel">● Disponível</span>
+              </div>
+            </div>
+            <div class="cartao-gato__corpo">
+              <h3 class="cartao-gato__nome">Biscuit</h3>
+              <p class="cartao-gato__descricao">
+                Fêmea, 1 ano. Curiosa e brincalhona. Ideal para lares com crianças.
+                Castrada, vacinada e vermifugada.
+              </p>
+              <ul class="cartao-gato__atributos" aria-label="Características">
+                <li class="cartao-gato__tag">Brincalhona</li>
+                <li class="cartao-gato__tag">Castrada</li>
+                <li class="cartao-gato__tag">Sociável</li>
+                <li class="cartao-gato__tag">1 ano</li>
+              </ul>
+              <a href="#como-ajudar" class="btn btn--primario" style="width:100%;justify-content:center;">
+                Quero Adotar
+              </a>
+            </div>
+          </article>
+
+          <!-- Gato 3 -->
+          <article class="cartao-gato revelar revelar-atraso-2" tabindex="0" role="article" aria-label="Gato Carvão disponível para adoção">
+            <div class="cartao-gato__foto" style="background: linear-gradient(160deg, #f5f0f8, #ede0f5);">
+              <div class="cartao-gato__emoji" aria-hidden="true">🐈‍⬛</div>
+              <div class="cartao-gato__status">
+                <span class="distintivo distintivo--disponivel">● Disponível</span>
+              </div>
+            </div>
+            <div class="cartao-gato__corpo">
+              <h3 class="cartao-gato__nome">Carvão</h3>
+              <p class="cartao-gato__descricao">
+                Macho, 3 anos. Tranquilo e observador. Perfeito para ambientes calmos.
+                Castrado, vacinado e sem FIV/FeLV.
+              </p>
+              <ul class="cartao-gato__atributos" aria-label="Características">
+                <li class="cartao-gato__tag">Tranquilo</li>
+                <li class="cartao-gato__tag">Castrado</li>
+                <li class="cartao-gato__tag">FIV Negativo</li>
+                <li class="cartao-gato__tag">3 anos</li>
+              </ul>
+              <a href="#como-ajudar" class="btn btn--primario" style="width:100%;justify-content:center;">
+                Quero Adotar
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="adocao__rodape revelar">
+          <p style="color: var(--cor-texto-suave); font-size: var(--fs-sm); margin-bottom: var(--espaco-5);">
+            Temos mais de 40 gatinhos aguardando um lar. Conheça todos eles.
+          </p>
+          <a href="#como-ajudar" class="btn btn--contorno btn--grande">
+            Ver Todos os Gatinhos
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════
+         COMO ATUAMOS — PILARES
+    ══════════════════════════════════ -->
+    <section id="como-atuamos" class="pilares secao" aria-labelledby="titulo-pilares">
+      <div class="container">
+
+        <header class="pilares__cabecalho">
+          <span class="etiqueta-secao revelar">Nossa Atuação</span>
+          <h2 id="titulo-pilares" class="pilares__titulo revelar revelar-atraso-1">
+            Do resgate ao lar,<br />cuidamos de cada etapa
+          </h2>
+          <p class="pilares__subtitulo revelar revelar-atraso-2">
+            Nossa metodologia garante que cada gatinho receba o cuidado
+            adequado antes de encontrar sua família definitiva.
+          </p>
+        </header>
+
+        <div class="pilares__grade">
+
+          <article class="cartao-pilar revelar">
+            <div class="cartao-pilar__icone" aria-hidden="true">🚑</div>
+            <h3 class="cartao-pilar__titulo">Resgate de Emergência</h3>
+            <p class="cartao-pilar__descricao">
+              Atendemos chamados 7 dias por semana. Nossa equipe de voluntários
+              capacitados resgata animais em situação de risco, maus-tratos
+              e abandono em toda a região.
+            </p>
+          </article>
+
+          <article class="cartao-pilar revelar revelar-atraso-1">
+            <div class="cartao-pilar__icone" aria-hidden="true">🏥</div>
+            <h3 class="cartao-pilar__titulo">Cuidados Veterinários</h3>
+            <p class="cartao-pilar__descricao">
+              Parceria com clínicas veterinárias que oferecem atendimento com
+              custo reduzido. Todos os animais passam por avaliação, vacinação,
+              castração e tratamento de doenças.
+            </p>
+          </article>
+
+          <article class="cartao-pilar revelar revelar-atraso-2">
+            <div class="cartao-pilar__icone" aria-hidden="true">🤲</div>
+            <h3 class="cartao-pilar__titulo">Lar Temporário</h3>
+            <p class="cartao-pilar__descricao">
+              Rede de famílias voluntárias que acolhem os gatinhos durante o
+              período de recuperação e socialização, preparando-os para a
+              vida em um lar definitivo.
+            </p>
+          </article>
+
+          <article class="cartao-pilar revelar revelar-atraso-3">
+            <div class="cartao-pilar__icone" aria-hidden="true">🔎</div>
+            <h3 class="cartao-pilar__titulo">Triagem Criteriosa</h3>
+            <p class="cartao-pilar__descricao">
+              Realizamos entrevistas e visitas domiciliares para garantir que
+              cada adotante está preparado para o compromisso de cuidar de um
+              felino ao longo de toda a vida.
+            </p>
+          </article>
+
+          <article class="cartao-pilar revelar revelar-atraso-4">
+            <div class="cartao-pilar__icone" aria-hidden="true">📚</div>
+            <h3 class="cartao-pilar__titulo">Educação e Conscientização</h3>
+            <p class="cartao-pilar__descricao">
+              Promovemos palestras em escolas, eventos de conscientização sobre
+              posse responsável e campanhas de castração gratuita em parceria
+              com órgãos municipais.
+            </p>
+          </article>
+
+          <article class="cartao-pilar revelar revelar-atraso-5">
+            <div class="cartao-pilar__icone" aria-hidden="true">🔄</div>
+            <h3 class="cartao-pilar__titulo">Acompanhamento Pós-Adoção</h3>
+            <p class="cartao-pilar__descricao">
+              Nossa equipe mantém contato com as famílias adotantes por 12 meses
+              após a adoção, oferecendo suporte comportamental e orientações
+              veterinárias.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════
+         DEPOIMENTOS
+    ══════════════════════════════════ -->
+    <section id="depoimentos" class="depoimentos secao" aria-labelledby="titulo-depoimentos">
+      <div class="container">
+
+        <header class="depoimentos__cabecalho">
+          <span class="etiqueta-secao revelar">Histórias Reais</span>
+          <h2 id="titulo-depoimentos" class="depoimentos__titulo revelar revelar-atraso-1">
+            O que dizem nossas famílias
+          </h2>
+        </header>
+
+        <div class="depoimentos__grade">
+
+          <article class="cartao-depoimento revelar">
+            <blockquote>
+              <p class="cartao-depoimento__texto">
+                Adotei a Mel há dois anos e não consigo imaginar minha vida sem ela.
+                O processo foi transparente, cuidadoso e a equipe da Patinhas Felizes
+                me apoiou em cada dúvida.
+              </p>
+            </blockquote>
+            <div class="cartao-depoimento__autor">
+              <div class="cartao-depoimento__avatar" aria-hidden="true">👩</div>
+              <div>
+                <p class="cartao-depoimento__nome">Ana Carolina Silva</p>
+                <p class="cartao-depoimento__papel">Adotante — Florianópolis</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="cartao-depoimento revelar revelar-atraso-1">
+            <blockquote>
+              <p class="cartao-depoimento__texto">
+                Ser voluntário da Patinhas Felizes transformou minha perspectiva.
+                Ver um gatinho resgatado em situação crítica se recuperar e encontrar
+                um lar é algo indescritível.
+              </p>
+            </blockquote>
+            <div class="cartao-depoimento__autor">
+              <div class="cartao-depoimento__avatar" aria-hidden="true">👨</div>
+              <div>
+                <p class="cartao-depoimento__nome">Rafael Mendes</p>
+                <p class="cartao-depoimento__papel">Voluntário há 3 anos</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="cartao-depoimento revelar revelar-atraso-2">
+            <blockquote>
+              <p class="cartao-depoimento__texto">
+                Nossa empresa apoia a ONG há 18 meses e os relatórios de impacto
+                são sempre detalhados e honestos. Uma causa que recomendo a todos
+                os nossos parceiros corporativos.
+              </p>
+            </blockquote>
+            <div class="cartao-depoimento__autor">
+              <div class="cartao-depoimento__avatar" aria-hidden="true">👩‍💼</div>
+              <div>
+                <p class="cartao-depoimento__nome">Luciana Ferreira</p>
+                <p class="cartao-depoimento__papel">Parceira Corporativa — Verde Vida Ltda.</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════
+         COMO AJUDAR
+    ══════════════════════════════════ -->
+    <section id="como-ajudar" class="como-ajudar secao" aria-labelledby="titulo-como-ajudar">
+      <div class="container">
+        <div class="como-ajudar__interior">
+
+          <!-- Coluna de Conteúdo -->
+          <div class="como-ajudar__conteudo">
+            <span class="etiqueta-secao revelar">Faça Parte</span>
+
+            <h2 id="titulo-como-ajudar" class="como-ajudar__titulo revelar revelar-atraso-1">
+              Existem muitas formas<br />de <em class="destaque-italic">transformar vidas</em>
+            </h2>
+
+            <p class="como-ajudar__texto revelar revelar-atraso-2">
+              Não é preciso adotar para fazer a diferença. Cada forma de apoio
+              contribui diretamente para o cuidado e bem-estar dos nossos gatinhos.
+            </p>
+
+            <ul class="como-ajudar__opcoes revelar revelar-atraso-3" role="list">
+
+              <li class="opcao-ajuda" role="listitem">
+                <div class="opcao-ajuda__icone" aria-hidden="true">🏠</div>
+                <div>
+                  <h3 class="opcao-ajuda__titulo">Lar Temporário</h3>
+                  <p class="opcao-ajuda__descricao">
+                    Acolha um gatinho em sua casa por algumas semanas enquanto
+                    buscamos o lar definitivo.
+                  </p>
+                </div>
+              </li>
+
+              <li class="opcao-ajuda" role="listitem">
+                <div class="opcao-ajuda__icone" aria-hidden="true">🤝</div>
+                <div>
+                  <h3 class="opcao-ajuda__titulo">Voluntariado</h3>
+                  <p class="opcao-ajuda__descricao">
+                    Participe das ações de resgate, cuidados, eventos e
+                    divulgação nas redes sociais.
+                  </p>
+                </div>
+              </li>
+
+              <li class="opcao-ajuda" role="listitem">
+                <div class="opcao-ajuda__icone" aria-hidden="true">💝</div>
+                <div>
+                  <h3 class="opcao-ajuda__titulo">Doação Financeira</h3>
+                  <p class="opcao-ajuda__descricao">
+                    Contribuições mensais garantem ração, medicamentos e
+                    atendimentos veterinários contínuos.
+                  </p>
+                </div>
+              </li>
+
+              <li class="opcao-ajuda" role="listitem">
+                <div class="opcao-ajuda__icone" aria-hidden="true">📦</div>
+                <div>
+                  <h3 class="opcao-ajuda__titulo">Doação de Itens</h3>
+                  <p class="opcao-ajuda__descricao">
+                    Ração, areia, cobertores, medicamentos e outros itens são
+                    sempre bem-vindos.
+                  </p>
+                </div>
+              </li>
+
+            </ul>
+          </div>
+
+          <!-- Coluna Visual -->
+          <div class="como-ajudar__visual revelar revelar-atraso-2">
+            <div class="como-ajudar__arte">
+              <div class="como-ajudar__arte-emoji" aria-hidden="true">🐾</div>
+              <div class="como-ajudar__arte-texto">
+                <p class="como-ajudar__arte-titulo">Juntos somos mais fortes</p>
+                <p class="como-ajudar__arte-subtitulo">Cada gesto importa. Cada patinha agradece.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════
+         CHAMADA PARA AÇÃO FINAL (CTA)
+    ══════════════════════════════════ -->
+    <section class="cta secao" aria-labelledby="titulo-cta">
+      <div class="container">
+        <div class="cta__interior">
+
+          <!-- Ornamentos decorativos de fundo -->
+          <div class="cta__ornamento cta__ornamento--1" aria-hidden="true">🐾</div>
+          <div class="cta__ornamento cta__ornamento--2" aria-hidden="true">🐾</div>
+
+          <h2 id="titulo-cta" class="cta__titulo revelar">
+            Uma patinha está esperando<br />
+            <em class="destaque-italic">exatamente por você</em>
+          </h2>
+
+          <p class="cta__subtitulo revelar revelar-atraso-1">
+            Dê o primeiro passo. Entre em contato, conheça nossos gatinhos
+            e descubra como um simples ato de amor pode mudar duas vidas.
+          </p>
+
+          <div class="cta__acoes revelar revelar-atraso-2">
+            <a href="#adocao"    class="btn btn--primario btn--grande">
+              🐱 Quero Adotar
+            </a>
+            <a href="#como-ajudar" class="btn btn--contorno btn--grande">
+              Outras Formas de Ajudar
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ══════════════════════════════════
+       RODAPÉ
+  ══════════════════════════════════ -->
+  <footer class="rodape" role="contentinfo">
+    <div class="container">
+
+      <div class="rodape__grade">
+
+        <!-- Coluna da Marca -->
+        <div class="rodape__marca">
+          <p class="rodape__logo-nome">Patinhas Felizes</p>
+          <p class="rodape__descricao">
+            ONG registrada dedicada ao resgate, cuidado e adoção responsável
+            de gatos em situação de vulnerabilidade desde 2017.
+          </p>
+          <nav class="rodape__redes" aria-label="Redes sociais">
+            <a href="#" class="rodape__rede-link" aria-label="Instagram">📷</a>
+            <a href="#" class="rodape__rede-link" aria-label="Facebook">📘</a>
+            <a href="#" class="rodape__rede-link" aria-label="WhatsApp">💬</a>
+            <a href="#" class="rodape__rede-link" aria-label="YouTube">▶</a>
+          </nav>
+        </div>
+
+        <!-- Coluna: Navegação -->
+        <div>
+          <h3 class="rodape__coluna-titulo">Navegação</h3>
+          <ul class="rodape__links" role="list">
+            <li><a href="#sobre"        class="rodape__link">Sobre Nós</a></li>
+            <li><a href="#adocao"       class="rodape__link">Adoção</a></li>
+            <li><a href="#como-atuamos" class="rodape__link">Como Atuamos</a></li>
+            <li><a href="#depoimentos"  class="rodape__link">Depoimentos</a></li>
+          </ul>
+        </div>
+
+        <!-- Coluna: Apoio -->
+        <div>
+          <h3 class="rodape__coluna-titulo">Como Ajudar</h3>
+          <ul class="rodape__links" role="list">
+            <li><a href="#como-ajudar" class="rodape__link">Lar Temporário</a></li>
+            <li><a href="#como-ajudar" class="rodape__link">Voluntariado</a></li>
+            <li><a href="#como-ajudar" class="rodape__link">Doação Financeira</a></li>
+            <li><a href="#como-ajudar" class="rodape__link">Doação de Itens</a></li>
+          </ul>
+        </div>
+
+        <!-- Coluna: Contato -->
+        <div>
+          <h3 class="rodape__coluna-titulo">Contato</h3>
+          <ul class="rodape__links" role="list">
+            <li><a href="mailto:contato@patinhasfelizes.org.br" class="rodape__link">contato@patinhasfelizes.org.br</a></li>
+            <li><a href="tel:+554899999999"                    class="rodape__link">(48) 99999-9999</a></li>
+            <li><span class="rodape__link" style="cursor:default;">Florianópolis — SC</span></li>
+            <li><a href="#" class="rodape__link">CNPJ: 00.000.000/0001-00</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="rodape__base">
+        <p>© 2025 Patinhas Felizes. Todos os direitos reservados. Feito com ♥ por quem ama gatos.</p>
+        <nav aria-label="Links legais">
+          <a href="#" class="rodape__link">Política de Privacidade</a>
+          &nbsp;·&nbsp;
+          <a href="#" class="rodape__link">Termos de Uso</a>
+        </nav>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- JavaScript — carregado com defer para não bloquear o parsing HTML -->
+  <script src="assets/js/principal.js" defer></script>
+
+</body>
+</html>
