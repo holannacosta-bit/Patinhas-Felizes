@@ -1,0 +1,160 @@
+/* ============================================================
+   Patinhas Felizes — Reset & Estilos Base
+   ============================================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--cor-fundo-primario);
+  background-image: var(--gradiente-fundo);
+  color: var(--cor-texto-primario);
+  font-family: var(--fonte-corpo);
+  font-size: var(--fs-base);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-normal);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* ── Scrollbar Personalizada ── */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--cor-fundo-secundario);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--cor-rosa-claro);
+  border-radius: var(--raio-cheio);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cor-rosa-medio);
+}
+
+/* ── Seleção de Texto ── */
+::selection {
+  background: var(--cor-rosa-pastel);
+  color: var(--cor-texto-primario);
+}
+
+/* ── Reset de Tipografia ── */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--fonte-titulo);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-apertado);
+  color: var(--cor-texto-primario);
+  letter-spacing: -0.01em;
+}
+
+p {
+  color: var(--cor-texto-secundario);
+  line-height: var(--lh-relaxado);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color var(--transicao-rapida);
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+/* ── Utilitários de Layout ── */
+.container {
+  width: 100%;
+  max-width: var(--largura-maxima);
+  margin-inline: auto;
+  padding-inline: var(--padding-container);
+}
+
+.secao {
+  padding-block: var(--espaco-24);
+}
+
+/* ── Animações de Visibilidade (Scroll Reveal) ──
+   Os elementos começam invisíveis e são revelados pelo JS via IntersectionObserver.
+   A classe .js-carregado é adicionada ao <html> pelo script, garantindo que
+   se o JS falhar, todo o conteúdo permaneça visível por padrão.
+   ── */
+.js-carregado .revelar {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.75s ease, transform 0.75s ease;
+}
+
+.js-carregado .revelar.visivel {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.revelar-atraso-1 { transition-delay: 0.10s; }
+.revelar-atraso-2 { transition-delay: 0.20s; }
+.revelar-atraso-3 { transition-delay: 0.30s; }
+.revelar-atraso-4 { transition-delay: 0.40s; }
+.revelar-atraso-5 { transition-delay: 0.50s; }
+
+/* ── Utilitário: Leitores de Tela ── */
+.sr-apenas {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* ── Utilitário: Texto em Itálico com Estilo ── */
+.destaque-italic {
+  font-family: var(--fonte-titulo);
+  font-style: italic;
+  color: var(--cor-rosa-escuro);
+}
+
+/* ── Decoração: Linha Ornamental ── */
+.ornamento-linha {
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-4);
+  color: var(--cor-rosa-claro);
+  font-size: var(--fs-lg);
+}
+
+.ornamento-linha::before,
+.ornamento-linha::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--cor-borda);
+}
